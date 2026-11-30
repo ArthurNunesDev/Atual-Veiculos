@@ -1,6 +1,6 @@
 # Atual Veículos — site
 
-**Acesse o site:** https://arthurnunesdev.github.io/atual-veiculos/
+**Acesse o site:** https://arthurnunesdev.github.io/Atual-Veiculos/
 
 Site da Atual Veículos (seminovos na Serra, ES): estoque com filtros, página de cada carro, simulador de parcela em até 60x, ficha de financiamento e avaliação de troca. Todo contato vai para o WhatsApp do vendedor.
 
@@ -17,7 +17,7 @@ python3 -m http.server 8000
 
 O site é publicado pelo GitHub Actions (`.github/workflows/pages.yml`). Cada push na `main` dispara o deploy e o site atualiza em 1 a 2 minutos. Também dá para rodar manualmente em Actions → Deploy no GitHub Pages → Run workflow.
 
-Endereço: https://arthurnunesdev.github.io/atual-veiculos/
+Endereço: https://arthurnunesdev.github.io/Atual-Veiculos/
 
 Configuração: Settings → Pages → Source: `GitHub Actions`.
 
