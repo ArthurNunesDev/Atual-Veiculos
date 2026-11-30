@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Estoque de seminovos | Atual Veículos, Serra (ES)</title>
+  <meta name="description" content="Veja todos os carros seminovos da Atual Veículos na Serra, ES. Filtre por marca, preço, ano e câmbio e simule a parcela em até 60x.">
+  <meta name="theme-color" content="#1c2128">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-light">
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header"></header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / Estoque</nav>
+        <h1 class="display">Estoque</h1>
+        <p>Todos os carros do pátio, com preço e parcela estimada. Gostou de um? Chame no WhatsApp direto da página do carro.</p>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+    </section>
+
+    <section class="sec" style="padding-top:2.5rem">
+      <div class="wrap estoque-layout">
+        <form class="filtros" id="filtros" aria-label="Filtrar carros" onsubmit="return false">
+          <h2>Filtrar</h2>
+          <div class="f-campo">
+            <label for="f-busca">Buscar</label>
+            <input type="search" id="f-busca" name="q" placeholder="Ex.: Onix, automático">
+          </div>
+          <div class="f-campo">
+            <span class="lbl">Tipo</span>
+            <div class="chips" id="f-categoria">
+              <label><input type="checkbox" name="categoria" value="hatch"><span>Hatch</span></label>
+              <label><input type="checkbox" name="categoria" value="sedan"><span>Sedã</span></label>
+              <label><input type="checkbox" name="categoria" value="suv"><span>SUV</span></label>
+              <label><input type="checkbox" name="categoria" value="picape"><span>Picape</span></label>
+            </div>
+          </div>
+          <div class="f-campo">
+            <label for="f-marca">Marca</label>
+            <select id="f-marca" name="marca"><option value="">Todas</option></select>
+          </div>
+          <div class="f-campo">
+            <span class="lbl">Preço</span>
+            <div class="f-dupla">
+              <input type="number" id="f-pmin" name="pmin" placeholder="Mínimo" inputmode="numeric" step="1000" aria-label="Preço mínimo">
+              <input type="number" id="f-pmax" name="pmax" placeholder="Máximo" inputmode="numeric" step="1000" aria-label="Preço máximo">
+            </div>
+          </div>
+          <div class="f-campo">
+            <label for="f-ano">Ano a partir de</label>
+            <select id="f-ano" name="ano"><option value="">Qualquer ano</option></select>
+          </div>
+          <div class="f-campo">
+            <label for="f-km">Quilometragem até</label>
+            <select id="f-km" name="km">
+              <option value="">Qualquer</option>
+              <option value="30000">30.000 km</option>
+              <option value="60000">60.000 km</option>
+              <option value="100000">100.000 km</option>
+            </select>
+          </div>
+          <div class="f-campo">
+            <span class="lbl">Câmbio</span>
+            <div class="chips">
+              <label><input type="checkbox" name="cambio" value="Manual"><span>Manual</span></label>
+              <label><input type="checkbox" name="cambio" value="Automático"><span>Automático</span></label>
+            </div>
+          </div>
+          <button type="reset" class="btn btn-ghost btn-block" id="f-limpar">Limpar filtros</button>
+          <button type="button" class="btn btn-block filtros-fechar" id="f-ver">Ver resultados</button>
+        </form>
+
+        <div>
+          <div class="estoque-top">
+            <p id="contagem" aria-live="polite"></p>
+            <div style="display:flex;gap:.5rem;align-items:center">
+              <button type="button" class="btn btn-ghost btn-filtros" id="abrir-filtros">Filtros</button>
+              <label class="sr-only" for="ordem">Ordenar</label>
+              <select id="ordem">
+                <option value="recentes">Mais recentes</option>
+                <option value="menor">Menor preço</option>
+                <option value="maior">Maior preço</option>
+                <option value="ano">Mais novos</option>
+                <option value="km">Menor km</option>
+              </select>
+            </div>
+          </div>
+          <div class="grid-carros" id="lista"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/veiculos.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/estoque.js"></script>
+</body>
+</html>

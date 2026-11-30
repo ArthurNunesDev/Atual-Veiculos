@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Financiamento de carro em até 60x na Serra (ES) | Atual Veículos</title>
+  <meta name="description" content="Simule a parcela do seu seminovo e faça a pré-análise de crédito em 2 minutos. Financiamento em até 60x na Atual Veículos, Serra (ES).">
+  <meta name="theme-color" content="#1c2128">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-light">
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header"></header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / Financiamento</nav>
+        <h1 class="display">Financie em até 60x</h1>
+        <p>Simule a parcela e mande sua ficha. Consultamos os bancos parceiros e respondemos pelo WhatsApp.</p>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap duas-col">
+        <div>
+          <form class="painel" id="simulador" aria-labelledby="sim-titulo" onsubmit="return false">
+            <h2 id="sim-titulo">Simule a parcela</h2>
+            <div class="painel-res" aria-live="polite">
+              <small>Parcela estimada</small>
+              <div class="odo" id="odo" aria-label="R$ 0"></div>
+              <small id="sim-resumo">&nbsp;</small>
+            </div>
+            <div class="painel-campo">
+              <label for="sim-valor">Valor do carro <output id="out-valor"></output></label>
+              <input type="range" id="sim-valor" min="30000" max="200000" step="100" value="70000">
+            </div>
+            <div class="painel-campo">
+              <label for="sim-entrada">Entrada <output id="out-entrada"></output></label>
+              <input type="range" id="sim-entrada" min="0" max="70000" step="100" value="14000">
+            </div>
+            <div class="painel-campo">
+              <span class="lbl" id="lbl-prazo">Prazo</span>
+              <div class="prazos" role="group" aria-labelledby="lbl-prazo" id="sim-prazos"></div>
+            </div>
+            <a href="#ficha" class="btn btn-amarelo btn-block" id="sim-cta" data-local>Enviar ficha com essa simulação</a>
+            <p class="painel-nota">Estimativa com taxa de referência. A parcela final depende da análise de crédito e do banco.</p>
+          </form>
+
+          <ul class="lista-check" data-reveal="stagger">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Entrada facilitada</strong>Seu usado pode ser a entrada.</div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Vários bancos</strong>Mandamos sua ficha para mais de um banco e trazemos a melhor taxa.</div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Sem sair de casa</strong>A análise é feita pelo WhatsApp. Você só vem buscar o carro.</div></li>
+          </ul>
+        </div>
+
+        <form class="form-card" id="ficha" data-form="financiamento" data-titulo="📋 Ficha de financiamento (site)" novalidate>
+          <div class="form-campos">
+            <h2>Pré-análise de crédito</h2>
+            <p style="color:var(--texto-2);margin-top:0">Leva menos de 2 minutos. Seus dados vão só para o vendedor da Atual Veículos.</p>
+            <div class="form-grid">
+              <div class="campo full"><label for="nome">Nome completo</label><input id="nome" name="nome" data-label="Nome" autocomplete="name" required></div>
+              <div class="campo"><label for="tel">WhatsApp</label><input id="tel" name="tel" data-label="WhatsApp" data-mask="tel" inputmode="tel" autocomplete="tel" placeholder="(27) 99999-9999" required></div>
+              <div class="campo"><label for="cpf">CPF</label><input id="cpf" name="cpf" data-label="CPF" data-mask="cpf" inputmode="numeric" placeholder="000.000.000-00" required></div>
+              <div class="campo"><label for="nasc">Data de nascimento</label><input id="nasc" name="nasc" data-label="Nascimento" type="date" required></div>
+              <div class="campo"><label for="renda">Renda mensal</label><input id="renda" name="renda" data-label="Renda" data-mask="dinheiro" inputmode="numeric" placeholder="R$ 3.000" required></div>
+              <div class="campo"><label for="trabalho">Trabalho</label>
+                <select id="trabalho" name="trabalho" data-label="Trabalho" required>
+                  <option value="">Selecione</option><option>Carteira assinada</option><option>Autônomo</option><option>Empresário / MEI</option><option>Servidor público</option><option>Aposentado</option>
+                </select></div>
+              <div class="campo"><label for="cnh">Tem CNH?</label>
+                <select id="cnh" name="cnh" data-label="CNH" required><option value="">Selecione</option><option>Sim</option><option>Não</option></select></div>
+              <div class="campo full"><label for="carro">Carro de interesse</label><input id="carro" name="carro" data-label="Carro" placeholder="Ex.: Onix 2021 ou ainda não sei"><small>Pode deixar em branco se ainda não escolheu.</small></div>
+              <div class="campo full"><label for="simulacao">Simulação</label><input id="simulacao" name="simulacao" data-label="Simulação" readonly></div>
+              <div class="campo full"><label for="troca">Vai dar carro na troca?</label>
+                <select id="troca" name="troca" data-label="Troca"><option>Não</option><option>Sim</option></select></div>
+              <label class="check full"><input type="checkbox" name="lgpd" id="lgpd" required><span>Autorizo a Atual Veículos a usar meus dados para consulta de crédito junto a bancos parceiros, conforme a <a href="privacidade.html">política de privacidade</a>.</span></label>
+              <div class="full"><button type="submit" class="btn btn-whats btn-lg btn-block">Enviar ficha pelo WhatsApp</button></div>
+            </div>
+          </div>
+          <div class="form-ok" tabindex="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10.5" stroke-width="1.5"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>
+            <h2>Ficha pronta</h2>
+            <p>Abrimos o WhatsApp com seus dados. Toque em enviar por lá e um vendedor responde ainda hoje.</p>
+            <a href="estoque.html" class="btn btn-ghost">Ver carros enquanto isso</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/veiculos.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/simulador.js"></script>
+  <script src="js/forms.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const q = new URLSearchParams(location.search);
+      if (q.get("carro")) document.getElementById("carro").value = q.get("carro");
+      const sim = document.getElementById("simulacao");
+      document.getElementById("simulador").addEventListener("simulou", (e) => {
+        const { valor, entrada, prazo, parcela } = e.detail, f = window.AV.brl;
+        sim.value = `${f(valor)} com ${f(entrada)} de entrada, ${prazo}x de ~${f(Math.round(parcela))}`;
+      });
+    });
+  </script>
+</body>
+</html>

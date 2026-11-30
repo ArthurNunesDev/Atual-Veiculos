@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>A loja | Atual Veículos, seminovos na Serra (ES)</title>
+  <meta name="description" content="Conheça a Atual Veículos: endereço, horários e como chegar na loja de seminovos na Serra, ES.">
+  <meta name="theme-color" content="#1c2128">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-light">
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header"></header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / A loja</nav>
+        <h1 class="display">A Atual Veículos</h1>
+        <p>Loja de seminovos na Serra, com estoque escolhido a dedo e financiamento para quem precisa de parcela que cabe no bolso.</p>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap duas-col">
+        <div class="prosa" data-reveal>
+          <!-- TODO: trocar pelo texto real da loja (desde quando, quem são os sócios, diferenciais) -->
+          <h2 style="margin-top:0">Quem somos</h2>
+          <p class="lead">Escreva aqui a história da loja: quando abriu, quem atende e por que os clientes voltam. Duas ou três frases bastam.</p>
+          <p>Todo carro passa por vistoria antes de entrar no pátio. Trabalhamos com vários bancos para conseguir aprovação e taxa melhores, e aceitamos seu usado como parte do pagamento.</p>
+          <ul class="lista-check">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Carros vistoriados</strong>Laudo cautelar disponível para consulta.</div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Documentação por nossa conta</strong>Transferência e papelada feitas pela loja.</div></li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><div><strong>Atendimento pelo WhatsApp</strong>Fotos, vídeos e simulação sem sair de casa.</div></li>
+          </ul>
+          <a href="https://www.instagram.com/atual.veiculos/" class="btn btn-ghost" target="_blank" rel="noopener">Ver o pátio no Instagram</a>
+        </div>
+        <div data-reveal>
+          <iframe class="mapa" id="mapa" title="Mapa da loja" loading="lazy" style="min-height:380px" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <ul class="info-lista" id="info-loja"></ul>
+          <a href="#" class="btn btn-whats" data-whats="Olá! Quero agendar uma visita na loja.">Agendar visita</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/veiculos.js"></script>
+  <script src="js/core.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const { L, esc } = window.AV;
+      document.getElementById("mapa").src = L.mapsEmbed;
+      const ico = (d) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">${d}</svg>`;
+      document.getElementById("info-loja").innerHTML = `
+        <li>${ico('<path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/>')}<div><strong>${esc(L.endereco)}</strong><br><a href="${L.mapsUrl}" target="_blank" rel="noopener">Abrir no Google Maps</a></div></li>
+        <li>${ico('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>')}<dl class="horarios">${L.horarios.map(([d, h]) => `<dt>${d}</dt><dd>${h}</dd>`).join("")}</dl></li>
+        <li>${ico('<path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/>')}<div><strong>${esc(L.telefone)}</strong><br>Ligação ou WhatsApp</div></li>`;
+    });
+  </script>
+</body>
+</html>

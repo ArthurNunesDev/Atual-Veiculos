@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Venda ou troque seu carro | Atual Veículos, Serra (ES)</title>
+  <meta name="description" content="Avaliamos seu carro e usamos como entrada no seminovo. Mande placa, quilometragem e fotos pelo site da Atual Veículos.">
+  <meta name="theme-color" content="#1c2128">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page-light">
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header"></header>
+
+  <main id="conteudo">
+    <section class="page-head">
+      <div class="wrap">
+        <nav class="migalhas" aria-label="Você está em"><a href="index.html">Início</a> / Venda ou troque</nav>
+        <h1 class="display">Seu carro vale entrada</h1>
+        <p>Conte como está o seu carro. A gente avalia e responde com uma proposta, para vender ou usar na troca.</p>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap duas-col">
+        <div>
+          <h2>Como funciona a avaliação</h2>
+          <ol class="passos passos-v" data-reveal="stagger">
+            <li><h3>Mande os dados</h3><p style="color:var(--texto-2)">Preencha o formulário ao lado. Leva 1 minuto.</p></li>
+            <li><h3>Envie as fotos</h3><p style="color:var(--texto-2)">Frente, traseira, laterais, painel com a km e interior, pelo WhatsApp.</p></li>
+            <li><h3>Receba a proposta</h3><p style="color:var(--texto-2)">Avaliamos pela FIPE e pelo estado do carro. A vistoria final é na loja.</p></li>
+          </ol>
+        </div>
+
+        <form class="form-card" id="form-troca" data-form="troca" data-titulo="🚗 Avaliação de carro (site)" novalidate>
+          <div class="form-campos">
+            <h2>Dados do seu carro</h2>
+            <div class="form-grid">
+              <div class="campo"><label for="placa">Placa</label><input id="placa" name="placa" data-label="Placa" data-mask="placa" placeholder="ABC1D23" autocapitalize="characters" required></div>
+              <div class="campo"><label for="t-km">Quilometragem</label><input id="t-km" name="km" data-label="Km" data-mask="km" inputmode="numeric" placeholder="65.000" required></div>
+              <div class="campo"><label for="t-marca">Marca</label><input id="t-marca" name="marca" data-label="Marca" placeholder="Ex.: Fiat" required></div>
+              <div class="campo"><label for="t-modelo">Modelo e versão</label><input id="t-modelo" name="modelo" data-label="Modelo" placeholder="Ex.: Uno Way 1.0" required></div>
+              <div class="campo"><label for="t-ano">Ano</label><input id="t-ano" name="ano" data-label="Ano" inputmode="numeric" placeholder="2018/2019" required></div>
+              <div class="campo"><label for="t-estado">Estado geral</label>
+                <select id="t-estado" name="estado" data-label="Estado" required><option value="">Selecione</option><option>Muito conservado</option><option>Bom, com detalhes</option><option>Precisa de reparos</option></select></div>
+              <div class="campo"><label for="t-quitado">Está quitado?</label>
+                <select id="t-quitado" name="quitado" data-label="Quitado" required><option value="">Selecione</option><option>Sim</option><option>Não, ainda financiado</option></select></div>
+              <div class="campo"><label for="t-objetivo">Você quer</label>
+                <select id="t-objetivo" name="objetivo" data-label="Objetivo" required><option value="">Selecione</option><option>Trocar por um carro da loja</option><option>Só vender</option></select></div>
+              <div class="campo full"><label for="t-interesse">Carro que quer levar (opcional)</label><input id="t-interesse" name="interesse" data-label="Interesse"></div>
+              <div class="campo"><label for="t-nome">Seu nome</label><input id="t-nome" name="nome" data-label="Nome" autocomplete="name" required></div>
+              <div class="campo"><label for="t-tel">WhatsApp</label><input id="t-tel" name="tel" data-label="WhatsApp" data-mask="tel" inputmode="tel" autocomplete="tel" required></div>
+              <div class="campo full"><label for="t-obs">Algo que devemos saber?</label><textarea id="t-obs" name="obs" data-label="Observações" placeholder="Ex.: pneus novos, único dono, batida leve na porta"></textarea></div>
+              <div class="full"><button type="submit" class="btn btn-whats btn-lg btn-block">Enviar para avaliação</button></div>
+            </div>
+          </div>
+          <div class="form-ok" tabindex="-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10.5" stroke-width="1.5"/><path d="M7 12.5l3.5 3.5L17 9"/></svg>
+            <h2>Dados prontos para envio</h2>
+            <p>Abrimos o WhatsApp com os dados do carro. Envie a mensagem e, em seguida, mande as fotos na mesma conversa.</p>
+            <a href="estoque.html" class="btn btn-ghost">Escolher meu próximo carro</a>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/veiculos.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/forms.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const c = new URLSearchParams(location.search).get("carro");
+      if (c) { document.getElementById("t-interesse").value = c; document.getElementById("t-objetivo").value = "Trocar por um carro da loja"; }
+    });
+  </script>
+</body>
+</html>

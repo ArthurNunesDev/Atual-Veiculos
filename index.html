@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atual Veículos | Seminovos na Serra (ES) com financiamento em até 60x</title>
+  <meta name="description" content="Carros seminovos na Serra, ES. Financiamento em até 60x, aceitamos seu carro na troca e atendimento rápido pelo WhatsApp.">
+  <meta property="og:title" content="Atual Veículos | Seminovos em até 60x na Serra (ES)">
+  <meta property="og:description" content="Veja o estoque, simule a parcela e fale com um vendedor pelo WhatsApp.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1c2128">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AutoDealer","name":"Atual Veículos","address":{"@type":"PostalAddress","addressLocality":"Serra","addressRegion":"ES","addressCountry":"BR"},"sameAs":["https://www.instagram.com/atual.veiculos/"]}
+  </script>
+</head>
+<body>
+  <a class="sr-only" href="#conteudo">Pular para o conteúdo</a>
+  <header id="site-header"></header>
+
+  <main id="conteudo">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <h1 class="display">
+            <span class="ln"><span>Seu próximo</span></span>
+            <span class="ln"><span>carro em</span></span>
+            <span class="ln"><span class="x60">até 60x.</span></span>
+          </h1>
+          <p class="hero-txt">Seminovos revisados na Serra, com financiamento facilitado e seu usado na troca. Escolha o carro, simule a parcela e fale direto com um vendedor.</p>
+          <div class="hero-ctas">
+            <a href="estoque.html" class="btn btn-amarelo btn-lg">Ver carros no estoque</a>
+            <a href="#" class="btn btn-ghost btn-lg" data-whats="Olá! Vim pelo site e quero ajuda para escolher um carro.">Falar com vendedor</a>
+          </div>
+          <ul class="hero-fatos">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Aceitamos troca</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Laudo cautelar</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Resposta no mesmo dia</li>
+          </ul>
+        </div>
+
+        <form class="painel" id="simulador" aria-labelledby="sim-titulo" onsubmit="return false">
+          <h2 id="sim-titulo">Quanto fica a parcela?</h2>
+          <div class="painel-res" aria-live="polite">
+            <small>Parcela estimada</small>
+            <div class="odo" id="odo" aria-label="R$ 0"></div>
+            <small id="sim-resumo">&nbsp;</small>
+          </div>
+          <div class="painel-campo">
+            <label for="sim-valor">Valor do carro <output id="out-valor"></output></label>
+            <input type="range" id="sim-valor" min="30000" max="200000" step="100" value="70000">
+          </div>
+          <div class="painel-campo">
+            <label for="sim-entrada">Entrada <output id="out-entrada"></output></label>
+            <input type="range" id="sim-entrada" min="0" max="70000" step="100" value="14000">
+          </div>
+          <div class="painel-campo">
+            <span class="lbl" id="lbl-prazo">Prazo</span>
+            <div class="prazos" role="group" aria-labelledby="lbl-prazo" id="sim-prazos"></div>
+          </div>
+          <a href="financiamento.html" class="btn btn-whats btn-block" id="sim-cta">Quero essa parcela</a>
+          <p class="painel-nota">Estimativa. A parcela final depende da análise de crédito.</p>
+        </form>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+      <div class="hero-carro" aria-hidden="true" id="hero-carro"></div>
+    </section>
+
+    <div class="marcas" aria-label="Marcas no estoque">
+      <div class="marcas-track" id="marcas"></div>
+    </div>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <div>
+            <h2>Chegaram na loja</h2>
+            <p>Os carros mais recentes do pátio. Toque para ver fotos, ficha completa e parcela.</p>
+          </div>
+          <div class="trilho-ctrl">
+            <button type="button" aria-label="Anterior" data-trilho="-1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M15 5l-7 7 7 7"/></svg></button>
+            <button type="button" aria-label="Próximo" data-trilho="1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M9 5l7 7-7 7"/></svg></button>
+          </div>
+        </div>
+        <div class="trilho" id="destaques" data-reveal></div>
+        <p data-reveal><a href="estoque.html" class="btn btn-ghost">Ver todo o estoque</a></p>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:0">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <h2>Procure pelo tipo de carro</h2>
+        </div>
+        <div class="cats" id="cats" data-reveal="stagger"></div>
+      </div>
+    </section>
+
+    <section class="sec passos-sec">
+      <div class="wrap">
+        <h2 data-reveal>Como funciona o financiamento</h2>
+        <p class="lead" data-reveal>Você resolve quase tudo pelo celular. Na loja, só assina e sai dirigindo.</p>
+        <ol class="passos" data-reveal>
+          <li><h3>Escolha o carro</h3><p>Veja o estoque no site ou peça indicação no WhatsApp.</p></li>
+          <li><h3>Envie a ficha</h3><p>Nome, CPF e renda. Leva menos de 2 minutos.</p></li>
+          <li><h3>Receba a resposta</h3><p>Consultamos os bancos parceiros e voltamos com a melhor condição.</p></li>
+          <li><h3>Retire o carro</h3><p>Assinatura na loja, documentação por nossa conta.</p></li>
+        </ol>
+        <a href="financiamento.html" class="btn btn-amarelo btn-lg" data-reveal>Fazer pré-análise de crédito</a>
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="wrap">
+        <div class="troca-box" data-reveal>
+          <div>
+            <h2>Seu carro vale como entrada</h2>
+            <p class="lead">Mande placa, quilometragem e algumas fotos. A gente avalia e já calcula quanto falta para o carro novo.</p>
+            <a href="troca.html" class="btn btn-lg" style="margin-top:1rem">Avaliar meu carro</a>
+          </div>
+          <div class="troca-vis" id="troca-vis" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec" style="padding-top:0">
+      <div class="wrap loja-grid">
+        <div data-reveal>
+          <h2>Venha ver de perto</h2>
+          <p class="lead">Test drive sem compromisso. Avise pelo WhatsApp que o carro fica separado para você.</p>
+          <ul class="info-lista" id="info-loja"></ul>
+          <a href="#" class="btn btn-whats" data-whats="Olá! Quero agendar uma visita na loja.">Agendar visita</a>
+        </div>
+        <div data-reveal>
+          <iframe class="mapa" id="mapa" title="Mapa da loja" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="sec cta-final">
+      <div class="wrap">
+        <h2 class="display" data-reveal>Não achou o carro que procura?</h2>
+        <p class="lead" data-reveal>Diga o modelo e o valor de parcela que cabe no seu bolso. A gente procura para você.</p>
+        <p data-reveal><a href="#" class="btn btn-whats btn-lg" data-whats="Olá! Estou procurando um carro e não achei no site. Procuro: ">Pedir pelo WhatsApp</a></p>
+      </div>
+      <div class="pista" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/veiculos.js"></script>
+  <script src="js/core.js"></script>
+  <script src="js/simulador.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
