@@ -1,5 +1,7 @@
 # Atual Veículos — site
 
+**Acesse o site:** https://arthurnunesdev.github.io/atual-veiculos/
+
 Site da Atual Veículos (seminovos na Serra, ES): estoque com filtros, página de cada carro, simulador de parcela em até 60x, ficha de financiamento e avaliação de troca. Todo contato vai para o WhatsApp do vendedor.
 
 Site estático (HTML, CSS e JavaScript puro). Não precisa de build nem servidor: funciona no GitHub Pages, Netlify, Vercel ou qualquer hospedagem.
@@ -11,9 +13,13 @@ python3 -m http.server 8000
 # abra http://localhost:8000
 ```
 
-## Publicar no GitHub Pages
+## Publicação (GitHub Pages)
 
-Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `root`.
+O site é publicado pelo GitHub Pages a partir da branch `main` (pasta raiz). Cada push na `main` atualiza o site em 1 a 2 minutos.
+
+Endereço: https://arthurnunesdev.github.io/atual-veiculos/
+
+Configuração: Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `/ (root)`.
 
 ## Onde editar
 
