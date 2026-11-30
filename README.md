@@ -15,11 +15,11 @@ python3 -m http.server 8000
 
 ## Publicação (GitHub Pages)
 
-O site é publicado pelo GitHub Pages a partir da branch `main` (pasta raiz). Cada push na `main` atualiza o site em 1 a 2 minutos.
+O site é publicado pelo GitHub Actions (`.github/workflows/pages.yml`). Cada push na `main` dispara o deploy e o site atualiza em 1 a 2 minutos. Também dá para rodar manualmente em Actions → Deploy no GitHub Pages → Run workflow.
 
 Endereço: https://arthurnunesdev.github.io/atual-veiculos/
 
-Configuração: Settings → Pages → Source: `Deploy from a branch` → Branch `main` / `/ (root)`.
+Configuração: Settings → Pages → Source: `GitHub Actions`.
 
 ## Onde editar
 
